@@ -14,3 +14,4 @@ What are your future plan
 # Profile
 Your name, skills, ... 
 
+<img width="415" height="669" alt="image" src="https://github.com/user-attachments/assets/373c2b52-295f-4edc-b8c2-cb450cf4a5f6" />
